@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777bb4.svg)](composer.json)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
-[![Packagist](https://img.shields.io/packagist/v/dmorenof/dog-ceo-sdk.svg)](https://packagist.org/packages/dmorenof/dog-ceo-sdk)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/dog-ceo-sdk.svg)](https://packagist.org/packages/sdk-generator/dog-ceo-sdk)
 
 **Dog breeds and pictures from the Dog API as typed PHP, generated from a recorded browser session.**
 
@@ -15,7 +15,7 @@ All breeds and sub-breeds, and random or full lists of pictures for any breed, f
 
 - **Generated from real traffic.** The Dog API publishes no machine-readable description; the generator read an HTTP Archive of real calls and found the breed, the sub-breed and the count in the paths (`/breed/{breed}/{subBreed}/images/random/{count}`).
 - Free API without a key: install and call.
-- **Generated from a recorded browser session (HAR), never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/dmorenof/sdk-generator) from the HTTP Archive (HAR) of real calls described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/dmorenof/sdk-runtime): when the source changes you regenerate, you do not patch.
+- **Generated from a recorded browser session (HAR), never edited by hand.** `src/` is produced by [sdk-generator](https://github.com/sdk-generator/sdk-generator) from the HTTP Archive (HAR) of real calls described in [contract/SOURCE.md](contract/SOURCE.md), on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the source changes you regenerate, you do not patch.
 - **Typed end to end.** 11 operations and 6 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
@@ -25,7 +25,7 @@ All breeds and sub-breeds, and random or full lists of pictures for any breed, f
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/dog-ceo-sdk
+composer require sdk-generator/dog-ceo-sdk
 ```
 
 ## Quick start
@@ -89,7 +89,7 @@ try {
 
 - [Operations catalog](docs/OPERATIONS.md)
 - [Vendor documentation](https://dog.ceo/dog-api/documentation/)
-- [sdk-runtime](https://github.com/dmorenof/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/dmorenof/sdk-generator)
+- [sdk-runtime](https://github.com/sdk-generator/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/sdk-generator/sdk-generator)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md)
 
 ## License
