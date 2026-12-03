@@ -1,0 +1,49 @@
+{
+    "name": "dmorenof/dog-ceo-sdk",
+    "description": "Unofficial PHP SDK for the Dog API (dog.ceo): breeds, sub-breeds and random dog pictures. Generated from a recorded browser session (HAR).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/dmorenof/dog-ceo-sdk",
+    "keywords": [
+        "sdk",
+        "api-client",
+        "php",
+        "har",
+        "sdk-runtime",
+        "dog-ceo",
+        "dogs",
+        "har"
+    ],
+    "authors": [
+        {
+            "name": "David Moreno Falero",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "dmorenof/sdk-runtime": "^1.14.1",
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "DogCeoSDK\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SdkTests\\": "Tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml",
+        "analyse": "phpstan analyse --no-progress --memory-limit=-1"
+    }
+}
