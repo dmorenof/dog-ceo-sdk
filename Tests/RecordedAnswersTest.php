@@ -71,7 +71,7 @@ final class RecordedAnswersTest extends TestCase
         try {
             \DogCeoSDK\Breed\ByBreed\Images::get('notabreed');
             self::fail('a 404 is not a success');
-        } catch (\Dmorenof\SdkRuntime\ApiException $e) {
+        } catch (\SDKGenerator\Runtime\ApiException $e) {
             self::assertSame(404, $e->response->status);
         }
     }

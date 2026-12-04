@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DogCeoSDK\Responses\Errors\Breed\ByBreed\Images;
 
-final class GetStatus404Response extends \Dmorenof\SdkRuntime\DTO
+final class GetStatus404Response extends \SDKGenerator\Runtime\DTO
 {
     public int $code;
     public string $message;

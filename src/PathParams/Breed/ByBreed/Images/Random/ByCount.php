@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace DogCeoSDK\PathParams\Breed\ByBreed\Images\Random;
 
-final class ByCount extends \Dmorenof\SdkRuntime\DTO
+final class ByCount extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'breed',
